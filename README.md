@@ -133,3 +133,4 @@ The strongest result is negative:
 - AffNIST and stronger baselines do not support a broad robustness claim
 - residual CNNs are the strongest model family in this repo’s current experiments
 
+That is the version worth writing up.
