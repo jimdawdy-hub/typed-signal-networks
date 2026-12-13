@@ -1,0 +1,9 @@
+representation,dims,alpha10_r2,alpha10_nmae,ridgecv_r2,ridgecv_nmae,median_alpha
+ResNet pooled (192d),192,0.4002,0.6065,0.4041,0.6074,10.0
+ViT CLS (192d),192,0.3565,0.6164,0.3687,0.6164,100.0
+ControlV2 primary (32d),32,0.3299,0.6546,0.3302,0.6553,10.0
+BaselineCNN penult. (382d),382,0.2212,0.6685,0.3201,0.6509,1000.0
+ComplexB phase (32d),32,0.2797,0.6884,0.2808,0.6895,100.0
+ComplexB digit caps (240d),240,0.1287,0.7908,0.2213,0.7298,1.0
+RealLarge digit caps (80d),80,0.0469,0.8412,0.1543,0.7769,0.1
+ControlV2 digit caps (80d),80,0.0445,0.8426,0.1412,0.7852,0.1

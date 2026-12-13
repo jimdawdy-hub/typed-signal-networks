@@ -1,0 +1,102 @@
+{
+  "environment": {
+    "cpu": "Genuine Intel(R) CPU 0000%@",
+    "torch_version": "2.11.0+cu130",
+    "num_threads": 4,
+    "dtype": "float32",
+    "input_shape_b256": [
+      256,
+      1,
+      28,
+      28
+    ],
+    "input_shape_b1": [
+      1,
+      1,
+      28,
+      28
+    ]
+  },
+  "models": {
+    "ResidualCNNBaseline": {
+      "model": "ResidualCNNBaseline",
+      "params": 1919178,
+      "param_mb_fp32": 7.321083068847656,
+      "analytical_macs_per_img": 279632768,
+      "analytical_flops_per_img": 559265536,
+      "torch_flop_counter_flops_per_img": 559265536,
+      "b256_ms_mean": 793.8853782058383,
+      "b256_ms_std": 75.77638330662258,
+      "b256_ms_per_img": 3.1011147586165557,
+      "b1_ms_mean": 3.9901438169181347,
+      "b1_ms_std": 0.36042240319757707,
+      "profiler_cpu_alloc_b256_mb": 1372.2119178771973,
+      "process_rss_mb": 822.609375,
+      "process_hwm_mb": 1057.21875
+    },
+    "BaselineCNN": {
+      "model": "BaselineCNN",
+      "params": 2768502,
+      "param_mb_fp32": 10.560997009277344,
+      "analytical_macs_per_img": 89701360,
+      "analytical_flops_per_img": 179402720,
+      "torch_flop_counter_flops_per_img": 179402720,
+      "b256_ms_mean": 335.00798186287284,
+      "b256_ms_std": 17.447260748236946,
+      "b256_ms_per_img": 1.308624929151847,
+      "b1_ms_mean": 1.216442915610969,
+      "b1_ms_std": 0.08568232789182094,
+      "profiler_cpu_alloc_b256_mb": 442.501953125,
+      "process_rss_mb": 870.734375,
+      "process_hwm_mb": 1056.51171875
+    },
+    "VisionTransformerBaseline": {
+      "model": "VisionTransformerBaseline",
+      "params": 2767663,
+      "param_mb_fp32": 10.557796478271484,
+      "analytical_macs_per_img": 141581526,
+      "analytical_flops_per_img": 283163052,
+      "torch_flop_counter_flops_per_img": 462252,
+      "b256_ms_mean": 339.1675296705216,
+      "b256_ms_std": 23.66289748781516,
+      "b256_ms_per_img": 1.324873162775475,
+      "b1_ms_mean": 3.453611631412059,
+      "b1_ms_std": 0.15375058888701276,
+      "profiler_cpu_alloc_b256_mb": 1215.626953125,
+      "process_rss_mb": 972.9921875,
+      "process_hwm_mb": 972.9921875
+    },
+    "ComplexCapsuleB": {
+      "model": "ComplexCapsuleB",
+      "params": 2767568,
+      "param_mb_fp32": 10.5577392578125,
+      "analytical_macs_per_img": 32435712,
+      "analytical_flops_per_img": 64871424,
+      "torch_flop_counter_flops_per_img": 64456704,
+      "b256_ms_mean": 254.751685486796,
+      "b256_ms_std": 11.483530825247538,
+      "b256_ms_per_img": 0.9951237714327968,
+      "b1_ms_mean": 1.5519763575866818,
+      "b1_ms_std": 0.07360628839879661,
+      "profiler_cpu_alloc_b256_mb": 303.00390625,
+      "process_rss_mb": 788.46875,
+      "process_hwm_mb": 983.94140625
+    },
+    "RealCapsuleControlV2": {
+      "model": "RealCapsuleControlV2",
+      "params": 2767568,
+      "param_mb_fp32": 10.55743408203125,
+      "analytical_macs_per_img": 32308992,
+      "analytical_flops_per_img": 64617984,
+      "torch_flop_counter_flops_per_img": 64548864,
+      "b256_ms_mean": 222.8719403191159,
+      "b256_ms_std": 25.806401592330147,
+      "b256_ms_per_img": 0.8705935168715465,
+      "b1_ms_mean": 1.2701106979511678,
+      "b1_ms_std": 0.06110866146983432,
+      "profiler_cpu_alloc_b256_mb": 254.10546875,
+      "process_rss_mb": 768.6171875,
+      "process_hwm_mb": 976.765625
+    }
+  }
+}

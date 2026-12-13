@@ -6,6 +6,12 @@ The idea behind the project was to ask whether a signal could also carry identit
 
 The repository tests that idea in a controlled way. The core experiments compare learned-phase complex capsules against real-valued capsule controls, parameter-matched CNN and ViT baselines, and a stronger residual CNN baseline on synthetic affine MNIST and AffNIST. The result is nuanced: learned phase helps within the capsule family, but stronger conventional models do better overall, and the broad robustness claim does not hold up. That makes the project a diagnostic study of what learned phase can and cannot do.
 
+## Conference Paper
+
+James Dawdy. *When Learned Phase Is Not Enough: A Diagnostic Evaluation of Typed Neural Signals for Affine Robustness*. Accepted at the 2027 International Conference on Image Processing and Capsule Networks (ICIPCN), paper ICIPCN-135. [Conference program](https://icipcn.com/2027/program-schedule.html)
+
+- [Conference experiment outputs](results/icipcn_camera_ready_20261211/)
+
 ## What’s Here
 
 - Capsule models with real and complex-valued routing
@@ -44,13 +50,15 @@ Those ideas inform the experiments here.
 
 ## Repo Layout
 
+- `paper/icipcn2027/` - conference figure data, plots, and plotting script
 - `ai_unity/` - shared training, evaluation, and model code
 - `complex-capsules/` - the capsule experiment entry points
 - `ternary-moe/` - the ternary/MoE experiment entry points
 - `tests/` - smoke tests and parser coverage
-- `results/` - saved logs, metrics, plots, and evaluation JSON/CSV outputs
+- `results/` - saved logs, metrics, plots, and evaluation JSON/CSV outputs (including `results/icipcn_camera_ready_20261211/`)
 - `UNITY_NOTEBOOK.md` - running experiment notes
 - `FINDINGS_SUMMARY.md` - distilled conclusions and tables
+- `CONTROL_RERUN_FINDINGS.md` - confound-fixed control rerun notes
 
 ## Data Policy
 
@@ -127,8 +135,9 @@ The current paper draft argues for a cautious interpretation:
 
 ## Research Findings
 
-The strongest result is negative:
+The strongest result is diagnostic:
 
-- synthetic affine gains exist within the capsule family
-- AffNIST and stronger baselines do not support a broad robustness claim
-- residual CNNs are the strongest model family in this repo’s current experiments
+- synthetic within-family affine gains exist (+2.22 to +2.56 pp over `RealCapsuleControlV2`, $p < 0.01$), halved after removing control confounds
+- AffNIST reverses the capsule ranking (-10.86 pp resized, -17.06 pp native, $p \le 0.0013$) and stronger CNN/ResNet baselines dominate overall accuracy
+- `ResidualCNNBaseline` achieves the highest accuracy across all regimes despite 31% fewer parameters, at 8.6× the MACs and 3.1× the batch CPU latency of `ComplexCapsuleB`
+- `RidgeCV` linear probes show complex digit capsules retain more translation signal than real digit capsules ($R^2 = 0.221$ vs. $0.141$), while real primary capsules ($0.330$), ResNet ($0.404$), and ViT ($0.369$) encode affine factors more strongly
