@@ -8,7 +8,9 @@ The repository tests that idea in a controlled way. The core experiments compare
 
 ## Conference Paper
 
-James Dawdy. *When Learned Phase Is Not Enough: A Diagnostic Evaluation of Typed Neural Signals for Affine Robustness*. Accepted at the 2027 International Conference on Image Processing and Capsule Networks (ICIPCN), paper ICIPCN-135. [Conference program](https://icipcn.com/2027/program-schedule.html)
+James Dawdy. *When Learned Phase Is Not Enough: A Diagnostic Evaluation of Typed Neural Signals for Affine Robustness*. Accepted for publication at the 7th International Conference on Image Processing and Capsule Networks (ICIPCN 2027), paper ICIPCN-135. [Conference website](https://icipcn.com/2027/) · [Conference program](https://icipcn.com/2027/program-schedule.html)
+
+The manuscript has been removed from this repository pursuant to the IEEE copyright agreement. To request a copy of the paper, contact the author directly at [jim@freecase.ai](mailto:jim@freecase.ai).
 
 - [Conference experiment outputs](results/icipcn_camera_ready_20261211/)
 
